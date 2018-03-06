@@ -90,7 +90,7 @@ object space 524288K, 8% used [0x54240000,0x56b9d808,0x74240000)
 
 Java의 힙 메모리 영역 중 Eden 영역(eden space)이 100%라는 정보를 볼 수 있다. Oracle JVM 에서는 새로 생성됐거나 생성된 지 얼마 되지 않은 객체는 Eden 영역에 저장된다. Eden 영역이 일정 비율 이상 차면 설정에 따라 가비지 컬렉션이 발생하고, 계속 생성돼 있을 필요가 있는 객체는 S0(from)라는 Survivor 영역으로 옮겨진다. 다시 Eden 영역이 차면 S1(to)이라는 또 다른 Survivor 영역으로 이동한다. 설정에 따라 조금씩 동작 방법이 다르지만 좀 더 오래 생성돼 있어야 하는 객체는 가비지 컬렉션을 거치면서 Old 영역으로 이동한다.
 
-![http://d2.naver.com/content/images/2015/06/helloworld-1329-3.png]()
+![](http://d2.naver.com/content/images/2015/06/helloworld-1329-3.png)
 
 S0(from)와 S1(to) 중 하나의 영역은 반드시 비어 있어야 하는데 크래시 로그에서 메모리 영역의 from 영역과 to 영역은 각각 89%와 43%다. 즉 가비지 컬렉션이 기대대로 동작하지 않은 것이다.
 
