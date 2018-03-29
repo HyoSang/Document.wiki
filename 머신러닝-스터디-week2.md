@@ -258,6 +258,11 @@ y_data = xy[:, [-1]]
 
 ### tensor flow 자체 csv 파일 호출
 
+![](http://cfile25.uf.tistory.com/image/213A363758C40A621D5AA4)
+
+* 다량의 트레이닝 데이터가 있을 경우, 리스트를 사용하면 모든 데이터를 메모리에 적재해야 하는 문제점이 있다.
+* 따라서 데이터를 큐에 넣고 feed에서 데이터를 요구할때 마다 데이터를 돌려주는 방식을 취하고 있다.
+
 ```python
 import tensorflow as tf
 filename_queue = tf.train.string_input_producer(
@@ -291,4 +296,5 @@ coord.request_stop()
 coord.join(threads)
 
 ```
+
 
