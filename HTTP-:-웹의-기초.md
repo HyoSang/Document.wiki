@@ -179,8 +179,13 @@
 - 우아하게(?) 커넥션을 끊으려면 보통 출력 커넥션을 끊고 입력 커넥션을 주기적으로 검사하면서 끊는 방법을 사용
 
 책 이외의 추가 정보 출처
+
 https://developer.mozilla.org/ko/docs/Web/HTTP/Headers
+
 https://tools.ietf.org/html/rfc7230#section-appendix-A.1.2
+
 https://tools.ietf.org/id/draft-thomson-hybi-http-timeout-01.html#rfc.section.2
+
 http://ktword.co.kr/word/abbr_view.php?m_temp1=3391
+
 https://developer.mozilla.org/ko/docs/Web/HTTP/Connection_management_in_http_1.x
