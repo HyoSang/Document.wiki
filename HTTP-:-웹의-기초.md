@@ -138,6 +138,7 @@
 
 #### TCP 느린 시작
 - TCP 커넥션이 막 만들어졌을때는 속도 제한을 걸고, 시간이 지날수록 차차 제한을 해제함
+- 네트워크 대역폭을 초과해서 전송함으로써 데이터 유실이 생기는것을 방지하기 위한 혼잡제어 알고리즘 중 하나
 
 #### 네이글 알고리즘
 - TCP 세그먼트는 플래그와 헤더를 기본적으로 포함해야 하므로 여러 작은 TCP 데이터를 하나로 합쳐서 전송하는 알고리즘
@@ -176,3 +177,10 @@
 ### 커넥션 끊기
 - 커넥션의 입출력을 모두 끊는 방법과 한 방향만 끊는 절반 끊기 방법이 있음
 - 우아하게(?) 커넥션을 끊으려면 보통 출력 커넥션을 끊고 입력 커넥션을 주기적으로 검사하면서 끊는 방법을 사용
+
+책 이외의 추가 정보 출처
+https://developer.mozilla.org/ko/docs/Web/HTTP/Headers
+https://tools.ietf.org/html/rfc7230#section-appendix-A.1.2
+https://tools.ietf.org/id/draft-thomson-hybi-http-timeout-01.html#rfc.section.2
+http://ktword.co.kr/word/abbr_view.php?m_temp1=3391
+https://developer.mozilla.org/ko/docs/Web/HTTP/Connection_management_in_http_1.x
