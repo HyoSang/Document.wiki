@@ -8,3 +8,5 @@
 - [쿠키](https://github.com/HyoSang/Document/wiki/11.-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EC%8B%9D%EB%B3%84%EA%B3%BC-%EC%BF%A0%ED%82%A4)
 - [HTTPS](https://github.com/HyoSang/Document/wiki/14.-%EB%B3%B4%EC%95%88-HTTP)
 - [[엔터티와 인코딩|15. 엔터티와 인코딩]]
+- [[국제화|16. 국제화]]
+- [[내용협상과 트랜스코딩|17. 내용협상과 트랜스코딩]]
